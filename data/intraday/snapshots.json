@@ -5424,6 +5424,182 @@
       ],
       "source": "腾讯指数快照 / 东方财富概念板块快照",
       "label": null
+    },
+    {
+      "timestamp": "2026-12-04T10:43:13.578471+08:00",
+      "date": "2026-12-04",
+      "bucket": "10:30",
+      "quotes": {
+        "sse": {
+          "price": 3647.24,
+          "change": -0.46
+        },
+        "csi300": {
+          "price": 4044.15,
+          "change": -0.39
+        },
+        "chinext": {
+          "price": 2446.62,
+          "change": -0.73
+        }
+      },
+      "breadth": {
+        "stocks": 5088,
+        "advancers": 687,
+        "decliners": 4326,
+        "flat": 75,
+        "limit_up_proxy": 33,
+        "limit_down_proxy": 24,
+        "median_change": -1.74,
+        "turnover_yi": 8996.0,
+        "advance_ratio": 13.5,
+        "source": "新浪财经全A快照",
+        "status": "live",
+        "fetched_at": "2026-12-04T10:43:55.369192+08:00",
+        "failures": [
+          "_fetch_breadth_eastmoney: ValueError"
+        ]
+      },
+      "themes": [
+        {
+          "key": "chip_equipment",
+          "name": "半导体设备",
+          "parent": "electronics",
+          "board": "光刻机",
+          "change": -1.8,
+          "amount": 27983662632.0
+        },
+        {
+          "key": "memory",
+          "name": "存储芯片",
+          "parent": "electronics",
+          "board": "存储芯片",
+          "change": -0.72,
+          "amount": 131837121557.0
+        },
+        {
+          "key": "cpo_optical",
+          "name": "CPO与光模块",
+          "parent": "telecom",
+          "board": "CPO概念",
+          "change": -1.53,
+          "amount": 124324227500.0
+        },
+        {
+          "key": "ai_compute",
+          "name": "AI算力",
+          "parent": "computer",
+          "board": "人工智能",
+          "change": -1.32,
+          "amount": 216571936272.0
+        },
+        {
+          "key": "robotics",
+          "name": "人形机器人",
+          "parent": "computer",
+          "board": "机器人概念",
+          "change": -1.47,
+          "amount": 191198739854.0
+        },
+        {
+          "key": "data_center_power",
+          "name": "数据中心电源",
+          "parent": "power_equipment",
+          "board": "液冷服务器",
+          "change": -1.57,
+          "amount": 84932383469.0
+        },
+        {
+          "key": "grid",
+          "name": "智能电网",
+          "parent": "power_equipment",
+          "board": "智能电网",
+          "change": -1.44,
+          "amount": 28424981440.0
+        },
+        {
+          "key": "energy_storage",
+          "name": "储能",
+          "parent": "power_equipment",
+          "board": "储能概念",
+          "change": -1.84,
+          "amount": 77809918573.0
+        },
+        {
+          "key": "thermal_power",
+          "name": "火电",
+          "parent": "utilities",
+          "board": "绿色电力",
+          "change": -1.49,
+          "amount": 17480932550.0
+        },
+        {
+          "key": "power_reform",
+          "name": "电力改革",
+          "parent": "utilities",
+          "board": "虚拟电厂",
+          "change": -1.74,
+          "amount": 7697901283.0
+        },
+        {
+          "key": "innovative_drug",
+          "name": "创新药",
+          "parent": "healthcare",
+          "board": "创新药",
+          "change": -1.09,
+          "amount": 20274478060.0
+        },
+        {
+          "key": "medical_service",
+          "name": "医疗服务",
+          "parent": "healthcare",
+          "board": "医疗器械概念",
+          "change": -1.13,
+          "amount": 47405966399.0
+        },
+        {
+          "key": "military_electronics",
+          "name": "军工电子",
+          "parent": "defense",
+          "board": "卫星互联网",
+          "change": -1.44,
+          "amount": 32649061282.0
+        },
+        {
+          "key": "commercial_aerospace",
+          "name": "商业航天",
+          "parent": "defense",
+          "board": "商业航天",
+          "change": -1.66,
+          "amount": 91196642042.0
+        },
+        {
+          "key": "copper",
+          "name": "铜",
+          "parent": "nonferrous",
+          "board": "铜缆高速连接",
+          "change": -0.98,
+          "amount": 23983873891.0
+        },
+        {
+          "key": "consumer_electronics",
+          "name": "消费电子",
+          "parent": "electronics",
+          "board": "消费电子概念",
+          "change": -1.16,
+          "amount": 106497765185.0
+        },
+        {
+          "key": "automotive_parts",
+          "name": "汽车零部件",
+          "parent": "auto",
+          "board": "智能驾驶",
+          "change": -1.43,
+          "amount": 87176257588.0
+        }
+      ],
+      "source": "腾讯指数快照 / 东方财富概念板块快照",
+      "label": null
     }
   ]
 }
